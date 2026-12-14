@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="CampusKart — Buy Smart. Sell Easy. Campus Life Made Better. A modern college student marketplace for books, electronics, calculators, stationery, and dorm essentials."
+  />
+  <title>CampusKart — Buy Smart. Sell Easy. Campus Life Made Better.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="brand" aria-label="CampusKart Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="url(#ck-logo-grad)" />
+            <path
+              d="M11 14.5C11 13.6716 11.6716 13 12.5 13H23.5C24.3284 13 25 13.6716 25 14.5V24C25 25.6569 23.6569 27 22 27H14C12.3431 27 11 25.6569 11 24V14.5Z"
+              stroke="white"
+              stroke-width="2"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M14.5 13V11.5C14.5 9.567 16.067 8 18 8C19.933 8 21.5 9.567 21.5 11.5V13"
+              stroke="white"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+            <circle cx="18" cy="20" r="2.2" fill="#DDD6FE" />
+            <defs>
+              <linearGradient id="ck-logo-grad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#0F214D" />
+                <stop offset="1" stop-color="#6D28D9" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">Campus<span class="brand-accent">Kart</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#explore-products" class="nav-link">Explore Products</a>
+        <a href="#how-it-works" class="nav-link">How It Works</a>
+        <a href="#about-us" class="nav-link">About Us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="pages/login.html" class="btn btn-outline-navy">Login</a>
+        <a href="pages/register.html" class="btn btn-primary">Get Started</a>
+      </div>
+
+      <button
+        type="button"
+        class="mobile-menu-toggle"
+        id="mobileMenuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="container mobile-drawer-inner">
+        <a href="#home" class="mobile-nav-link">Home</a>
+        <a href="#explore-products" class="mobile-nav-link">Explore Products</a>
+        <a href="#how-it-works" class="mobile-nav-link">How It Works</a>
+        <a href="#about-us" class="mobile-nav-link">About Us</a>
+        <div class="mobile-drawer-actions">
+          <a href="pages/login.html" class="btn btn-outline-navy btn-full">Login</a>
+          <a href="pages/register.html" class="btn btn-primary btn-full">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg-glow hero-bg-glow-1" aria-hidden="true"></div>
+      <div class="hero-bg-glow hero-bg-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span>Trusted Student-to-Student Campus Marketplace</span>
+          </div>
+
+          <h1 class="hero-title">
+            Buy Smart. Sell Easy.
+            <span class="text-gradient">Campus Life Made Better.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Save up to 65% on textbooks, graphing calculators, electronics, stationery, and dorm gear from fellow students on your campus — safe meetups, zero shipping delays.
+          </p>
+
+          <!-- Search Bar -->
+          <form class="hero-search" id="heroSearchForm" role="search" aria-label="Search marketplace products">
+            <div class="search-input-wrap">
+              <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="M21 21L16.65 16.65" stroke-linecap="round" />
+              </svg>
+              <input
+                type="search"
+                id="heroSearchInput"
+                class="search-input"
+                placeholder="Search Engineering Math, Java book, calculator, laptop..."
+                aria-label="Search campus products"
+              />
+            </div>
+            <button type="submit" class="btn btn-primary search-submit">Search</button>
+          </form>
+
+          <!-- Primary CTA & Secondary Link -->
+          <div class="hero-cta-row">
+            <a href="#explore-products" class="btn btn-navy btn-lg">
+              <span>Explore Marketplace</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#how-it-works" class="btn btn-ghost btn-lg">See How It Works</a>
+          </div>
+
+          <!-- Campus Trust Metrics -->
+          <div class="hero-stats" aria-label="Marketplace highlights">
+            <div class="hero-stat">
+              <strong class="stat-value">2,400+</strong>
+              <span class="stat-label">Active Listings</span>
+            </div>
+            <div class="hero-stat-divider" aria-hidden="true"></div>
+            <div class="hero-stat">
+              <strong class="stat-value">60% Avg.</strong>
+              <span class="stat-label">Student Savings</span>
+            </div>
+            <div class="hero-stat-divider" aria-hidden="true"></div>
+            <div class="hero-stat">
+              <strong class="stat-value">On-Campus</strong>
+              <span class="stat-label">Safe Exchanges</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Attractive Product Showcase -->
+        <div class="hero-showcase" aria-label="Featured student product showcase">
+          <div class="showcase-main-card">
+            <div class="showcase-card-top">
+              <span class="pill pill-purple">Top Campus Pick</span>
+              <span class="pill pill-condition-mint">Like New</span>
+            </div>
+            <div class="showcase-main-img-wrap">
+              <img
+                src="assets/images/electronics-headphones.jpg"
+                alt="Wireless Noise-Canceling Headphones"
+                class="showcase-main-img"
+              />
+            </div>
+            <div class="showcase-main-info">
+              <div>
+                <p class="showcase-category">Electronics • North Quad</p>
+                <h2 class="showcase-item-title">Headphones</h2>
+              </div>
+              <div class="showcase-price-col">
+                <span class="showcase-price">₹350</span>
+                <span class="showcase-retail">₹1,299 retail</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-side-stack">
+            <div class="showcase-mini-card">
+              <div class="mini-img-wrap">
+                <img src="assets/images/calculator-graphing.jpg" alt="Scientific Calculator" />
+              </div>
+              <div class="mini-info">
+                <span class="mini-tag">Calculators</span>
+                <h3>Scientific Calculator</h3>
+                <div class="mini-meta">
+                  <strong>₹450</strong>
+                  <span class="mini-cond">Mint</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="showcase-mini-card">
+              <div class="mini-img-wrap">
+                <img src="assets/images/books-math.svg" alt="Engineering Mathematics Book" />
+              </div>
+              <div class="mini-info">
+                <span class="mini-tag">Books</span>
+                <h3>Engineering Mathematics Book</h3>
+                <div class="mini-meta">
+                  <strong>₹150</strong>
+                  <span class="mini-cond">Like New</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="showcase-trust-banner">
+              <div class="trust-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <strong>Library &amp; Union Meetups</strong>
+                <span>Inspect in person before you pay</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section categories-section" id="categories">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-eyebrow">Browse by Category</span>
+          <h2 class="section-title">Everything You Need for Campus Life</h2>
+          <p class="section-subtitle">
+            Jump straight into popular student categories to find semester essentials at student-friendly prices.
+          </p>
+        </div>
+
+        <div class="categories-grid" id="categoriesGrid">
+          <button type="button" class="category-card" data-category="Books">
+            <span class="category-icon category-icon-navy" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="category-name">Books</span>
+            <span class="category-desc">Textbooks, lab manuals &amp; prep guides</span>
+            <span class="category-count" data-count-for="Books">2 listings</span>
+          </button>
+
+          <button type="button" class="category-card" data-category="Electronics">
+            <span class="category-icon category-icon-purple" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                <rect x="2" y="4" width="20" height="14" rx="2" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M8 21h8M12 18v3" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="category-name">Electronics</span>
+            <span class="category-desc">Headphones, keyboards &amp; study tech</span>
+            <span class="category-count" data-count-for="Electronics">2 listings</span>
+          </button>
+
+          <button type="button" class="category-card" data-category="Calculators">
+            <span class="category-icon category-icon-navy" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                <rect x="4" y="2" width="16" height="20" rx="2" />
+                <rect x="8" y="6" width="8" height="4" rx="1" />
+                <path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01" stroke-linecap="round" />
+              </svg>
+            </span>
+            <span class="category-name">Calculators</span>
+            <span class="category-desc">Graphing &amp; scientific exam gear</span>
+            <span class="category-count" data-count-for="Calculators">1 listing</span>
+          </button>
+
+          <button type="button" class="category-card" data-category="Stationery">
+            <span class="category-icon category-icon-purple" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                <path d="M12 19l7-7 3 3-7 7-3-3z" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M2 2l7.586 7.586" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="category-name">Stationery</span>
+            <span class="category-desc">Notebooks, drafting pens &amp; kits</span>
+            <span class="category-count" data-count-for="Stationery">2 listings</span>
+          </button>
+
+          <button type="button" class="category-card" data-category="Others">
+            <span class="category-icon category-icon-navy" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="category-name">Others</span>
+            <span class="category-desc">Backpacks, desk lamps &amp; dorm gear</span>
+            <span class="category-count" data-count-for="Others">1 listing</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="section products-section" id="explore-products">
+      <div class="container">
+        <div class="products-header">
+          <div>
+            <span class="section-eyebrow">Featured Listings</span>
+            <h2 class="section-title">Fresh Finds Around Campus</h2>
+          </div>
+
+          <div class="products-controls">
+            <div class="filter-pills" id="categoryFilters" role="tablist" aria-label="Filter products by category">
+              <button type="button" class="filter-pill active" data-filter="All" role="tab" aria-selected="true">All</button>
+              <button type="button" class="filter-pill" data-filter="Books" role="tab" aria-selected="false">Books</button>
+              <button type="button" class="filter-pill" data-filter="Electronics" role="tab" aria-selected="false">Electronics</button>
+              <button type="button" class="filter-pill" data-filter="Calculators" role="tab" aria-selected="false">Calculators</button>
+              <button type="button" class="filter-pill" data-filter="Stationery" role="tab" aria-selected="false">Stationery</button>
+              <button type="button" class="filter-pill" data-filter="Others" role="tab" aria-selected="false">Others</button>
+            </div>
+
+            <div class="sort-wrap">
+              <label for="sortSelect" class="sr-only">Sort products</label>
+              <select id="sortSelect" class="sort-select" aria-label="Sort products">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Active Filter / Search Status -->
+        <div class="results-bar" id="resultsBar">
+          <p class="results-summary" id="resultsSummary">Showing 8 campus listings</p>
+          <div style="display:flex;align-items:center;gap:1rem;flex-wrap:wrap;">
+            <button type="button" class="reset-filters-btn hidden" id="resetFiltersBtn">Clear search &amp; filters</button>
+            <a href="pages/explore.html" class="text-link" style="font-size:0.88rem;">Open Full Marketplace &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="products-grid" id="productsGrid" aria-live="polite"></div>
+
+        <!-- Empty State -->
+        <div class="empty-state hidden" id="emptyState">
+          <div class="empty-state-icon" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="11" cy="11" r="8" />
+              <path d="M21 21l-4.35-4.35" stroke-linecap="round" />
+            </svg>
+          </div>
+          <h3>No matching campus items found</h3>
+          <p>Try searching another keyword or reset your category filter to browse all student listings.</p>
+          <button type="button" class="btn btn-primary" id="emptyResetBtn">Show All Products</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section how-section" id="how-it-works">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-eyebrow">Simple &amp; Student-Safe</span>
+          <h2 class="section-title">How It Works</h2>
+          <p class="section-subtitle">
+            Go from searching to saving in three straightforward steps designed around campus convenience.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-number">01</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="M21 21l-4.35-4.35" stroke-linecap="round" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="step-title">Browse Products</h3>
+            <p class="step-desc">
+              Explore verified listings by category, course subject, or condition. Compare prices and find what you need right near your dorm or department.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-number">02</span>
+              <span class="step-icon step-icon-purple" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="step-title">Contact Seller</h3>
+            <p class="step-desc">
+              Message the student seller directly to ask questions, verify textbook editions or calculator models, and agree on a campus meetup spot.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-number">03</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="step-title">Buy or Exchange</h3>
+            <p class="step-desc">
+              Meet safely at the library, student union, or quad. Inspect the item in person and buy at a fair price or swap gear with another student.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="section about-section" id="about-us">
+      <div class="container about-grid">
+        <div class="about-content">
+          <span class="section-eyebrow">About CampusKart</span>
+          <h2 class="section-title">Built to Make Campus Essentials Accessible &amp; Sustainable</h2>
+          <p class="about-text">
+            Every semester, students spend thousands of rupees on textbooks, calculators, electronics, and dorm supplies that are only needed for a few months — while graduating seniors pack away items in great condition.
+          </p>
+          <p class="about-text">
+            CampusKart bridges that gap with a clean, trustworthy campus marketplace where students buy smart, sell easy, and keep useful gear circulating within their own university community.
+          </p>
+          <div class="about-actions">
+            <a href="#explore-products" class="btn btn-primary">Explore Student Deals</a>
+          </div>
+        </div>
+
+        <div class="about-highlights">
+          <div class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div>
+              <h3>Campus-First Community</h3>
+              <p>Connect exclusively with peers on your campus — no shipping boxes, no long drives, no middlemen.</p>
+            </div>
+          </div>
+
+          <div class="highlight-card">
+            <div class="highlight-icon highlight-icon-purple" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 5h12M6 10h12M14 5a4.5 4.5 0 0 1 0 9H7l8 6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div>
+              <h3>Smart Semester Savings</h3>
+              <p>Keep more of your budget for campus life while earning quick cash from last semester's gear.</p>
+            </div>
+          </div>
+
+          <div class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5" stroke-linecap="round" />
+                <path d="M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.784 1.784 0 0 0 0-1.775l-1.226-2.12" stroke-linecap="round" />
+                <path d="M14 16l-3 3 3 3" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M8.293 13.596L7.196 9.5 3.1 10.598" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M9.344 5.811l1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.784 1.784 0 0 1 1.546.888l3.943 6.843" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div>
+              <h3>Circular &amp; Eco-Friendly</h3>
+              <p>Extending the life of textbooks, electronics, and dorm lamps reduces campus waste year after year.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="#home" class="brand brand-footer" aria-label="CampusKart Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="36" height="36" rx="10" fill="url(#ck-footer-grad)" />
+              <path
+                d="M11 14.5C11 13.6716 11.6716 13 12.5 13H23.5C24.3284 13 25 13.6716 25 14.5V24C25 25.6569 23.6569 27 22 27H14C12.3431 27 11 25.6569 11 24V14.5Z"
+                stroke="white"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M14.5 13V11.5C14.5 9.567 16.067 8 18 8C19.933 8 21.5 9.567 21.5 11.5V13"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+              <circle cx="18" cy="20" r="2.2" fill="#DDD6FE" />
+              <defs>
+                <linearGradient id="ck-footer-grad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#312E81" />
+                  <stop offset="1" stop-color="#7C3AED" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span class="brand-text">Campus<span class="brand-accent-light">Kart</span></span>
+        </a>
+        <p class="footer-tagline">
+          Buy Smart. Sell Easy. Campus Life Made Better. The peer-to-peer marketplace tailored for college communities.
+        </p>
+
+        <!-- Social Links -->
+        <div class="social-links" aria-label="CampusKart social media links">
+          <a href="#footer" class="social-link" aria-label="Instagram" data-preview-action="social">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke-linecap="round" />
+            </svg>
+          </a>
+          <a href="#footer" class="social-link" aria-label="X (Twitter)" data-preview-action="social">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4l16 16M20 4L4 20" stroke-linecap="round" />
+            </svg>
+          </a>
+          <a href="#footer" class="social-link" aria-label="LinkedIn" data-preview-action="social">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+              <rect x="2" y="9" width="4" height="12" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+          <a href="#footer" class="social-link" aria-label="Discord Community" data-preview-action="social">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">About</h3>
+        <ul class="footer-list">
+          <li><a href="#about-us">Our Mission</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#explore-products">Featured Deals</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Contact</h3>
+        <ul class="footer-list">
+          <li><a href="mailto:hello@campuskart.edu">hello@campuskart.edu</a></li>
+          <li><a href="#footer" data-preview-action="contact">Campus Ambassadors</a></li>
+          <li><a href="#footer" data-preview-action="contact">Student Union Hub</a></li>
+          <li><a href="#footer" data-preview-action="contact">Partner With Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Help</h3>
+        <ul class="footer-list">
+          <li><a href="#how-it-works">Buying &amp; Exchange Guide</a></li>
+          <li><a href="#footer" data-preview-action="help">Safe Meetup Tips</a></li>
+          <li><a href="#footer" data-preview-action="help">Condition Guidelines</a></li>
+          <li><a href="#footer" data-preview-action="help">FAQs</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 CampusKart. All rights reserved.</p>
+      <p class="footer-note">Made for students &bull; Safe campus trading</p>
+    </div>
+  </footer>
+
+  <!-- Lightweight Product Quick-View Modal (Static Preview Only) -->
+  <div class="modal-backdrop hidden" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close product preview">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+        </svg>
+      </button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Non-intrusive Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
